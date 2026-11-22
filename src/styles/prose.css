@@ -70,12 +70,13 @@
     color: var(--aqua-hover);
 }
 
+/* 有padding的旧图片样式 */
 /* .md-content img {
     max-width: 100%;
     height: auto;
     border-radius: 4px;
     margin: 1.5em auto;
-} 有padding的旧图片样式*/
+} */
 
 /* ===== 正文图片：横向铺满文章卡片 ===== */
 
