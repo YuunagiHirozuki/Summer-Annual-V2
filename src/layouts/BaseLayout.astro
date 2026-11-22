@@ -53,7 +53,11 @@ const { title, description, hero = 'half', heroImage } = Astro.props
             ) : null
         }
 
-        <main id="main" class:list={['w-full', hero === 'none' && 'pt-16']}>
+        <main 
+            id="main"
+            data-pagefind-body
+            class:list={['w-full', hero === 'none' && 'pt-16']}
+        >
             <slot />
         </main>
 
